@@ -15,7 +15,7 @@
 | [**StayMetric**](https://github.com/mishitaverma/customer-churn-prediction-engine) | Customer churn prediction, SHAP explainability & revenue-at-risk analytics on 7k+ telecom records | `Python` `MySQL` `Scikit-Learn` `SHAP` `Streamlit` |
 | [**Expense Data Warehouse**](https://github.com/mishitaverma/Corporate-Expense-Data-Warehouse) | Relational warehouse schema & SQL reconciliation queries to flag corporate receipt discrepancies | `PostgreSQL` `SQL` `Data Modeling` |
 | **Drawtify** | Collaborative real-time whiteboard web app with minimalist canvas controls | `Next.js 15` `React` `TypeScript` `Tailwind` |
-| **Spectra** | Dark-mode moodboard & automated color palette extractor for visual curation | `Python` `Streamlit` `Computer Vision` |
+| **Smart Room Occupancy Counter** | Real-time computer vision pipeline for automated headcount and space utilization tracking | `Python` `OpenCV` `YOLOv8` |
 
 <br/>
 
