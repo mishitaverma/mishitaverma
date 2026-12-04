@@ -1,41 +1,52 @@
-<svg width="1200" height="300" viewBox="0 0 1200 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="1100" height="230" viewBox="0 0 1100 230" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#8b949e" stop-opacity="0.14" />
+    <radialGradient id="ambient1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.18" />
+      <stop offset="60%" stop-color="#3b82f6" stop-opacity="0.06" />
       <stop offset="100%" stop-color="#0d1117" stop-opacity="0" />
     </radialGradient>
-    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#21262d" stroke-width="0.75" />
-    </pattern>
+    <radialGradient id="ambient2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ec4899" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="lineFade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#30363d" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0" />
+    </linearGradient>
   </defs>
 
-  <rect width="1200" height="300" rx="12" fill="#0d1117" />
-  <rect x="0.5" y="0.5" width="1199" height="299" rx="11.5" stroke="#21262d" />
+  
+  <rect width="1100" height="230" fill="#0d1117" />
 
-  <rect x="720" y="1" width="479" height="298" fill="url(#grid)" opacity="0.65" />
-  <circle cx="960" cy="150" r="180" fill="url(#glow)" />
+  
+  <circle cx="880" cy="110" r="190" fill="url(#ambient1)" />
+  <circle cx="980" cy="150" r="140" fill="url(#ambient2)" />
 
-  <rect x="850" y="78" width="220" height="144" stroke="#30363d" stroke-width="1" stroke-dasharray="3 3" />
-  <rect x="847" y="75" width="6" height="6" fill="#0d1117" stroke="#8b949e" stroke-width="1" />
-  <rect x="1067" y="75" width="6" height="6" fill="#0d1117" stroke="#8b949e" stroke-width="1" />
-  <rect x="847" y="219" width="6" height="6" fill="#0d1117" stroke="#8b949e" stroke-width="1" />
-  <rect x="1067" y="219" width="6" height="6" fill="#0d1117" stroke="#8b949e" stroke-width="1" />
+  
+  <circle cx="910" cy="115" r="76" stroke="#30363d" stroke-width="0.8" stroke-dasharray="2 4" />
+  <circle cx="910" cy="115" r="44" stroke="#484f58" stroke-width="0.8" />
+  <circle cx="910" cy="115" r="4" fill="#c9d1d9" />
+  <circle cx="954" cy="115" r="3" fill="#818cf8" />
+  <circle cx="856" cy="61" r="2.5" fill="#8b949e" />
+  <line x1="910" y1="115" x2="954" y2="115" stroke="#484f58" stroke-width="0.8" />
+  <line x1="856" y1="61" x2="910" y2="115" stroke="#30363d" stroke-width="0.8" />
 
-  <rect x="882" y="156" width="18" height="42" rx="2" fill="#21262d" />
-  <rect x="914" y="132" width="18" height="66" rx="2" fill="#30363d" />
-  <rect x="946" y="144" width="18" height="54" rx="2" fill="#484f58" />
-  <rect x="978" y="106" width="18" height="92" rx="2" fill="#8b949e" />
-  <rect x="1010" y="120" width="18" height="78" rx="2" fill="#c9d1d9" />
-
-  <text x="64" y="96" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" letter-spacing="2.5">
-    01 // PORTFOLIO &amp; LAB
+  
+  <text x="8" y="46" fill="#818cf8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" letter-spacing="2">
+    AI / ML  ·  SOFTWARE ENGINEERING  ·  PRODUCT &amp; DESIGN
   </text>
 
-  <text x="62" y="164" fill="#f0f6fc" font-family="Georgia, &#39;Times New Roman&#39;, serif" font-size="56" font-weight="400" letter-spacing="-0.5">
-    mishita verma.
+  <text x="8" y="102" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="34" font-weight="600" letter-spacing="-0.8">
+    Engineering intelligent systems
+  </text>
+  <text x="8" y="144" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="34" font-weight="400" letter-spacing="-0.8">
+    with a product designer’s eye.
   </text>
 
-  <text x="64" y="210" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="17" letter-spacing="0.4">
-    ai / ml  ·  software engineering  ·  product &amp; data
+  <text x="8" y="190" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="14.5">
+    B.Tech CSE (AI/ML) ’27  ·  Building end-to-end ML models, full-stack web apps &amp; data tools.
   </text>
+
+  
+  <rect x="8" y="224" width="1084" height="1" fill="url(#lineFade)" />
 </svg>
